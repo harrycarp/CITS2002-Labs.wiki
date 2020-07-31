@@ -2,5 +2,9 @@
 
 This Wiki will outline the process in setting up WSL, IDE's and best practices for compiling and running your code. (As well as some other nifty tricks).
 
+1. Setting up WSL
+2. Compiling and Running Code (WSL/SSH)
+3. Using an IDE (Make's life easier)
+
 
 
